@@ -87,10 +87,10 @@
             "language": "C",
             "license": "NOASSERTION",
             "last_commit": "2026-11-02T07:08:10Z",
-            "open_issues": 477,
+            "open_issues": 484,
             "owner": "jqlang",
             "repo": "jq",
-            "stars": 36485,
+            "stars": 36499,
             "topics": [
               "jq"
             ]
@@ -113,7 +113,7 @@
             "open_issues": 34,
             "owner": "TomWright",
             "repo": "dasel",
-            "stars": 8141,
+            "stars": 8151,
             "topics": [
               "cli",
               "config",
@@ -176,7 +176,7 @@
             "open_issues": 18,
             "owner": "itchyny",
             "repo": "gojq",
-            "stars": 3822,
+            "stars": 3823,
             "topics": [
               "cli-tool",
               "cli-utility",
@@ -315,7 +315,7 @@
             "open_issues": 44,
             "owner": "mgdm",
             "repo": "htmlq",
-            "stars": 7590,
+            "stars": 7591,
             "topics": []
           },
           "first_seen": "2026-08-28T23:04:46.469Z"
@@ -366,7 +366,7 @@
             "open_issues": 20,
             "owner": "kislyuk",
             "repo": "yq",
-            "stars": 3007,
+            "stars": 3009,
             "topics": [
               "cli",
               "command-line",
@@ -428,7 +428,7 @@
             "open_issues": 88,
             "owner": "chmln",
             "repo": "sd",
-            "stars": 7492,
+            "stars": 7498,
             "topics": [
               "cli",
               "command-line",
@@ -456,7 +456,7 @@
             "open_issues": 28,
             "owner": "ms-jpq",
             "repo": "sad",
-            "stars": 2056,
+            "stars": 2057,
             "topics": [
               "cli",
               "command-line",
@@ -490,10 +490,10 @@
             "language": "Rust",
             "license": "Unlicense",
             "last_commit": "2026-11-24T14:57:01Z",
-            "open_issues": 85,
+            "open_issues": 87,
             "owner": "BurntSushi",
             "repo": "ripgrep",
-            "stars": 70536,
+            "stars": 70587,
             "topics": [
               "cli",
               "command-line",
@@ -522,7 +522,7 @@
             "language": "C",
             "license": "Apache-2.0",
             "last_commit": "2024-06-16T19:37:41Z",
-            "open_issues": 565,
+            "open_issues": 564,
             "owner": "ggreer",
             "repo": "the_silver_searcher",
             "stars": 27121,
@@ -549,11 +549,11 @@
             "id": 183980799,
             "language": "C++",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-24T01:03:16Z",
+            "last_commit": "2026-11-30T01:03:41Z",
             "open_issues": 14,
             "owner": "Genivia",
             "repo": "ugrep",
-            "stars": 3341,
+            "stars": 3343,
             "topics": [
               "code-search",
               "file-indexing",
@@ -593,11 +593,11 @@
             "id": 130464961,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T17:17:03Z",
-            "open_issues": 564,
+            "last_commit": "2026-11-30T19:55:40Z",
+            "open_issues": 568,
             "owner": "sharkdp",
             "repo": "bat",
-            "stars": 61612,
+            "stars": 61644,
             "topics": [
               "cli",
               "command-line",
@@ -623,11 +623,11 @@
             "id": 219616873,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-25T15:21:06Z",
-            "open_issues": 275,
+            "last_commit": "2026-11-30T07:53:06Z",
+            "open_issues": 276,
             "owner": "charmbracelet",
             "repo": "glow",
-            "stars": 28250,
+            "stars": 28270,
             "topics": [
               "cli",
               "excitement",
@@ -653,7 +653,7 @@
             "open_issues": 59,
             "owner": "Textualize",
             "repo": "rich-cli",
-            "stars": 3784,
+            "stars": 3783,
             "topics": [
               "markdown",
               "rich",
@@ -777,7 +777,7 @@
             "open_issues": 9,
             "owner": "greymd",
             "repo": "teip",
-            "stars": 595,
+            "stars": 596,
             "topics": [
               "awk",
               "cli",
@@ -808,7 +808,7 @@
             "open_issues": 12,
             "owner": "lotabout",
             "repo": "rargs",
-            "stars": 573,
+            "stars": 574,
             "topics": []
           },
           "first_seen": "2026-08-28T23:04:46.469Z"
@@ -968,7 +968,7 @@
             "open_issues": 117,
             "owner": "soimort",
             "repo": "translate-shell",
-            "stars": 7538,
+            "stars": 7539,
             "topics": []
           },
           "first_seen": "2026-08-28T23:04:46.469Z"
@@ -1053,11 +1053,11 @@
             "id": 571770,
             "language": "Haskell",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-29T19:24:53Z",
-            "open_issues": 1047,
+            "last_commit": "2026-11-30T07:10:53Z",
+            "open_issues": 1051,
             "owner": "jgm",
             "repo": "pandoc",
-            "stars": 47128,
+            "stars": 47149,
             "topics": [
               "commonmark",
               "converter",
@@ -1121,7 +1121,7 @@
             "open_issues": 42,
             "owner": "sharkdp",
             "repo": "pastel",
-            "stars": 6614,
+            "stars": 6621,
             "topics": [
               "cli",
               "color-converter",
@@ -1229,7 +1229,7 @@
             "open_issues": 197,
             "owner": "alebcay",
             "repo": "awesome-shell",
-            "stars": 38041,
+            "stars": 38049,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1259,7 +1259,7 @@
             "open_issues": 5,
             "owner": "agarrharr",
             "repo": "awesome-cli-apps",
-            "stars": 20667,
+            "stars": 20669,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1283,7 +1283,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-08-16T10:39:55Z",
-            "open_issues": 28,
+            "open_issues": 29,
             "owner": "gendotnew",
             "repo": "command-line-tools",
             "stars": 505,
@@ -1303,7 +1303,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:21:02.617Z",
+    "last_updated": "2026-12-01T03:56:26.911Z",
     "original_repository_info": {
       "archived": false,
       "description": "🐚 A list of useful commands in the Unix shell one liner",
